@@ -28,11 +28,7 @@ Durante o desenvolvimento deste projeto, explorei conceitos fundamentais de cria
 
 ## 🚀 Como executar
 
-1. Clone ou baixe este repositório.
-2. Abra o GDevelop.
-3. Abra o arquivo JSON do projeto, localizado na pasta `game`.
-4. Execute a prévia do jogo.
-5. Ou só copie esse código e rode na barra de navegação
+Copie e cola a URL na barra de navegação:
 https://gd.games/lelemorais/primeiro-contato
 
 ## 📌 Status do projeto
